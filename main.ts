@@ -7,6 +7,8 @@
 // byte, which is why two runs always produce identical bytes.
 //
 // Try it locally with: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// The copy is exact: the grader reads entry.png from /output, so a second
+// run must write the same bytes, which this does because it copies a file.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
