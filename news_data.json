@@ -1,0 +1,372 @@
+{
+  "also": [
+    {
+      "n": 14,
+      "text": "Kushner, Witkoff leave Putin talks with no deal"
+    },
+    {
+      "n": 15,
+      "text": "Zelensky: Trump-Putin friendship is 'strange'"
+    },
+    {
+      "n": 16,
+      "text": "Putin commissions Zircon-armed sub Perm"
+    },
+    {
+      "n": 17,
+      "text": "Spain votes tomorrow; PP leads, Vox close"
+    },
+    {
+      "n": 18,
+      "text": "France marches: 44,500 turn out, down sharply"
+    },
+    {
+      "n": 19,
+      "text": "UK benefits systems offline after cyber attack"
+    },
+    {
+      "n": 20,
+      "text": "8 nations urge PA elections by early 2027"
+    },
+    {
+      "n": 21,
+      "text": "Armed group boards ship off Yemen's Balhaf"
+    },
+    {
+      "n": 22,
+      "text": "Myanmar strikes hit wedding venue, school"
+    },
+    {
+      "n": 23,
+      "text": "Nizhyn strike kills 7, wounds 7"
+    },
+    {
+      "n": 24,
+      "text": "Moscow: 460 Ukrainian drones targeted region — CLAIM"
+    },
+    {
+      "n": 25,
+      "text": "Iran urges Iraq to reject US interference"
+    },
+    {
+      "n": 26,
+      "text": "M5 quake rattles Los Angeles; wine shatters"
+    },
+    {
+      "n": 27,
+      "text": "Falklands oil bid rejected by court"
+    },
+    {
+      "n": 28,
+      "text": "Kenya cult leader guilty over 123 deaths"
+    },
+    {
+      "n": 29,
+      "text": "14 migrants dead on boat off Canary Islands"
+    },
+    {
+      "n": 30,
+      "text": "US women beat Haiti 8-0, reach World Cup"
+    },
+    {
+      "n": 31,
+      "text": "Columbus 1-0 Inter Miami; Messi out"
+    },
+    {
+      "n": 32,
+      "text": "WWE's Bronson Reed dies aged 38"
+    },
+    {
+      "n": 33,
+      "text": "NBA: Spurs rally past Lakers 99-96"
+    },
+    {
+      "n": 34,
+      "text": "Utah completes perfect 12-0 season"
+    },
+    {
+      "n": 35,
+      "text": "Leeds 3-0 Coventry; Longstaff scores twice"
+    },
+    {
+      "n": 36,
+      "text": "EPA: no lead rise after Iowa blast"
+    },
+    {
+      "n": 37,
+      "text": "Top US court to rule on assault-weapon bans"
+    }
+  ],
+  "date_check": "Left out, from an earlier day:  Kuwait drone deaths Thu 26  •  EU budget failure Thu 26  •  Pacific Archer strike Thu 27  •  NZ final count Fri 27  •  China shares surge Fri 27",
+  "fields": 18,
+  "numbers": [
+    [
+      "162",
+      "drones fired at Ukraine; 141 downed"
+    ],
+    [
+      "$13.1bn",
+      "Black Friday online sales, record"
+    ],
+    [
+      "$5.9bn",
+      "assets of failed United Fidelity Bank"
+    ],
+    [
+      "M6.7",
+      "Kamchatka quake, 188 km deep"
+    ],
+    [
+      "4-0",
+      "Brentford at Old Trafford, first since 1937"
+    ]
+  ],
+  "region_pills": [
+    [
+      "GULF",
+      4,
+      [
+        178,
+        34,
+        34
+      ]
+    ],
+    [
+      "EUROPE",
+      7,
+      [
+        15,
+        42,
+        74
+      ]
+    ],
+    [
+      "MIDDLE EAST",
+      5,
+      [
+        120,
+        90,
+        20
+      ]
+    ],
+    [
+      "ASIA-PACIFIC",
+      7,
+      [
+        0,
+        120,
+        120
+      ]
+    ],
+    [
+      "N. AMERICA",
+      5,
+      [
+        90,
+        60,
+        140
+      ]
+    ],
+    [
+      "LATIN AMERICA",
+      2,
+      [
+        180,
+        120,
+        40
+      ]
+    ],
+    [
+      "AFRICA",
+      2,
+      [
+        200,
+        120,
+        20
+      ]
+    ],
+    [
+      "SPORT",
+      4,
+      [
+        60,
+        90,
+        160
+      ]
+    ],
+    [
+      "WORLD",
+      1,
+      [
+        80,
+        80,
+        80
+      ]
+    ]
+  ],
+  "regions": 11,
+  "sources_line": "Sources (28 Nov reports): Reuters, AP, BBC, AFP, Al Jazeera, CENTCOM, MSF, USGS, FDIC, Mastercard SpendingPulse. Original vector art & map. No speculation shown as fact. All 37 stories: Sat 28 Nov 2026, UTC. Drawn scenes, not photos.",
+  "stories": [
+    {
+      "conf": "OFFICIAL",
+      "detail": "CENTCOM calls the claim of a hit on USS Abraham Lincoln and a $2.5m Hormuz toll false.",
+      "headline": "US rejects Iran's Lincoln strike claim",
+      "ill": "ship",
+      "kicker": "GULF  •  IRAN WAR",
+      "n": 1,
+      "source": "US Central Command  •  Reuters",
+      "stat": "CLAIM REJECTED",
+      "why": "Tehran's account names no proof."
+    },
+    {
+      "conf": "OFFICIAL",
+      "detail": "Overnight wave hits Kyiv, Nizhyn and Dnipropetrovsk; a Kyiv drone kills 1, wounds 4.",
+      "headline": "162 drones fired; 141 downed, 10 killed",
+      "ill": "drones",
+      "kicker": "UKRAINE  •  WAR",
+      "n": 2,
+      "source": "Ukrainian Air Force  •  AP",
+      "stat": "162 DRONES",
+      "why": "Winter grid attacks go on."
+    },
+    {
+      "conf": "OFFICIAL",
+      "detail": "Regulators close United Fidelity Bank; First Citizens takes $4.5bn in deposits.",
+      "headline": "Biggest US bank failure in 2 years",
+      "ill": "building",
+      "kicker": "EVANSVILLE  •  BANKING",
+      "n": 3,
+      "source": "FDIC  •  OCC  •  AP",
+      "stat": "$5.9BN ASSETS",
+      "why": "FDIC cost put at $1.83bn."
+    },
+    {
+      "conf": "OFFICIAL",
+      "detail": "A Houthi cruise missile and one toward Al-Shuqaiq are stopped; no damage, no injuries.",
+      "headline": "Saudi intercepts missile aimed at Riyadh",
+      "ill": "drones",
+      "kicker": "RIYADH  •  DEFENCE",
+      "n": 4,
+      "source": "Saudi-led coalition  •  Reuters",
+      "stat": "INTERCEPTED"
+    },
+    {
+      "conf": "REPORTED",
+      "detail": "MSF calls it a direct hit; Israel says the two were Hamas fighters. Account disputed.",
+      "headline": "Strike on Gaza MSF clinic kills 2 staff",
+      "ill": "clinic",
+      "kicker": "GAZA CITY  •  WAR",
+      "n": 5,
+      "source": "MSF  •  Israeli military  •  BBC",
+      "stat": "MSF CLINIC HIT"
+    },
+    {
+      "conf": "REPORTED",
+      "detail": "Eisenkot would lead first in a rotating unity government, Netanyahu proposes.",
+      "headline": "Netanyahu offers rival first turn as PM",
+      "ill": "parliament",
+      "kicker": "JERUSALEM  •  POLITICS",
+      "n": 6,
+      "source": "BBC  •  Washington Post",
+      "stat": "UNITY OFFER"
+    },
+    {
+      "conf": "OFFICIAL",
+      "detail": "62 km NNW of Yelizovo, 188 km deep; no damage reported, no tsunami warning.",
+      "headline": "M6.7 quake strikes Russia's far east",
+      "ill": "mine",
+      "kicker": "KAMCHATKA  •  QUAKE",
+      "n": 7,
+      "source": "USGS  •  Reuters",
+      "stat": "M6.7"
+    },
+    {
+      "conf": "REPORTED",
+      "detail": "DPP wins 10 of 22 mayor and county races; Taipei mayor Chiang re-elected.",
+      "headline": "Taiwan ruling party gains in local vote",
+      "ill": "parliament",
+      "kicker": "TAIPEI  •  ELECTION",
+      "n": 8,
+      "source": "Reuters  •  AP",
+      "stat": "10 OF 22"
+    },
+    {
+      "conf": "REPORTED",
+      "detail": "Online sales reach $13.1bn; store and online sales ex-fuel and cars up 5.8%.",
+      "headline": "Black Friday online sales hit record",
+      "ill": "chart",
+      "kicker": "NEW YORK  •  RETAIL",
+      "n": 9,
+      "source": "Mastercard SpendingPulse  •  AP",
+      "stat": "$13.1BN"
+    },
+    {
+      "conf": "OFFICIAL",
+      "detail": "Wilson scores twice; first Brentford win there since 1937. Pochettino's home debut ruined.",
+      "headline": "Brentford stun Man Utd 4-0 at Old Trafford",
+      "ill": "flags",
+      "kicker": "MANCHESTER  •  FOOTBALL",
+      "n": 10,
+      "source": "Brentford FC  •  BBC  •  Reuters",
+      "stat": "4-0"
+    },
+    {
+      "conf": "REPORTED",
+      "detail": "Police use tear gas and water cannon as crowds demand PM Rama resign.",
+      "headline": "Albania protests turn violent on Independence Day",
+      "ill": "court",
+      "kicker": "TIRANA  •  PROTEST",
+      "n": 11,
+      "source": "Reuters  •  AP",
+      "stat": "TIRANA"
+    },
+    {
+      "conf": "REPORTED",
+      "detail": "Mostly children hurt; officials blame a mining-explosives depot accident, not an attack.",
+      "headline": "Afghan school blast kills 10, hurts 110",
+      "ill": "building",
+      "kicker": "KUNAR  •  BLAST",
+      "n": 12,
+      "source": "Interior ministry  •  BBC",
+      "stat": "10 KILLED"
+    },
+    {
+      "conf": "REPORTED",
+      "detail": "ChatGPT-maker alleges Apple stole secrets through a former employee.",
+      "headline": "OpenAI counter-sues Apple over trade secrets",
+      "ill": "lock",
+      "kicker": "SAN FRANCISCO  •  TECH",
+      "n": 13,
+      "source": "BBC  •  Reuters",
+      "stat": "COUNTERSUIT"
+    }
+  ],
+  "subhead": "US rejects Iran's Lincoln claim  •  Biggest US bank failure in 2 years  •  Brentford stun Man Utd 4-0",
+  "timeline": [
+    [
+      "01:15",
+      "Kamchatka M6.7"
+    ],
+    [
+      "08:30",
+      "Macy's parade"
+    ],
+    [
+      "12:00",
+      "CENTCOM rejects Iran claim"
+    ],
+    [
+      "14:10",
+      "Afghanistan blast"
+    ],
+    [
+      "16:00",
+      "Brentford 4-0"
+    ],
+    [
+      "17:46",
+      "Hormuz tanker hit"
+    ]
+  ],
+  "total_stories": 37
+}
