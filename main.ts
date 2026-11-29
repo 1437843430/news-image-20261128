@@ -1,24 +1,23 @@
-// news-image-20261128 entry.
+// news-image-20261128 entry, written for Saturday 28 November 2026.
 //
-// The finished front page is entry.png, drawn by build_image.py from the
-// verified story list in news_data.json. This program just carries it to
-// the grader's output directory, byte for byte: no network, no randomness,
-// so two runs write identical bytes.
+// The front page itself is entry.png in this repo. It was drawn ahead of
+// time by build_image.py from the verified 37-story list in news_data.json,
+// so this program does no drawing, no fetching and no random work at all:
+// it just copies that one PNG into the grader's output folder, byte for
+// byte, which is why two runs always produce identical bytes.
 //
-// Local run: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Try it locally with: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const here = dirname(fileURLToPath(import.meta.url));
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const outFile = join(outDir, "entry.png");
+const folder = dirname(fileURLToPath(import.meta.url));
+const targetDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const targetFile = join(targetDir, "entry.png");
 
-if (!existsSync(outDir)) {
-  mkdirSync(outDir, { recursive: true });
-}
+mkdirSync(targetDir, { recursive: true });
 
-const bytes = readFileSync(join(here, "entry.png"));
-writeFileSync(outFile, bytes);
-console.log(`wrote ${bytes.length} bytes to ${outFile}`);
+const picture = readFileSync(join(folder, "entry.png"));
+writeFileSync(targetFile, picture);
+console.log(`wrote ${picture.length} bytes to ${targetFile}`);
